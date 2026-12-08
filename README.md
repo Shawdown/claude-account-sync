@@ -94,3 +94,7 @@ The merge logic has tests that run in PowerShell 7 on any OS:
 ```
 pwsh -File tests/merge-tests.ps1
 ```
+
+## License
+
+[MIT](LICENSE)
